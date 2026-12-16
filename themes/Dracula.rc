@@ -1,0 +1,87 @@
+# Dracula – NeoMutt adaptation
+#
+# Generated automatically from iTerm2-Color-Schemes
+# Source: Dracula
+#
+# Base palette
+# bg:  #282a36
+# fg:  #f8f8f2
+# grey:#6272a4
+
+########################################
+# Global Defaults
+########################################
+
+color normal color255 default
+color error color203 default
+color message color141 default
+color indicator color212 default
+color tree color61 default
+
+########################################
+# Status Bar
+########################################
+
+color status color255 default
+
+########################################
+# Index View
+########################################
+
+color index color255 default
+color index_number color61 default
+color index_author color141 default
+color index_subject color255 default
+color index_date color228 default
+color index_flags color203 default
+
+color index color203 default "~D"
+color index color229 default "~T"
+color indicator underline color212 default
+
+########################################
+# Headers
+########################################
+
+color hdrdefault color255 default
+color header color141 default "^From:"
+color header color141 default "^To:"
+color header color228 default "^Subject:"
+color header color228 default "^Date:"
+color header color159 default "^Reply-To:"
+color header color159 default "^Message-ID:"
+
+########################################
+# Body
+########################################
+
+color body color255 default ".*"
+color quoted0 color84 default
+color quoted1 color159 default
+color signature color61 default
+color body color183 default "(https?|ftp)://[^ ]+"
+
+########################################
+# Search
+########################################
+
+color search color228 default
+
+########################################
+# Compose
+########################################
+
+color compose_header color141 default
+color compose_security_encrypt color203 default
+color compose_security_sign color84 default
+color compose_security_both color159 default
+
+########################################
+# Diff / Patch
+########################################
+
+color body color84 default "^\\+.*"
+color body color203 default "^-.*"
+color body color228 default "^@@.*"
+
+# vim: ft=neomuttrc
