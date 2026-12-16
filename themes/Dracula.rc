@@ -16,7 +16,7 @@ color normal color255 default
 color error color203 default
 color message color141 default
 color indicator color212 default
-color tree color61 default
+color tree color244 default
 
 ########################################
 # Status Bar
@@ -29,7 +29,7 @@ color status color255 default
 ########################################
 
 color index color255 default
-color index_number color61 default
+color index_number color244 default
 color index_author color141 default
 color index_subject color255 default
 color index_date color228 default
