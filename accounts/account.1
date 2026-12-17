@@ -1,4 +1,4 @@
-# Account 1 - Bavarian Caps (Local Maildir Mode)
+# Account 1 - Bavarian Caps (IMAP)
 set realname   = "Michael Lang"
 set from       = "michi.lang@bavarian-caps.de"
 set use_from   = yes
@@ -8,10 +8,11 @@ set smtp_url   = "smtps://michi.lang@bavarian-caps.de@bavarian-caps.de:465"
 set smtp_pass  = "`pass show email/michi.lang@bavarian-caps.de`"
 
 # -----------------------------
-# Local Maildir Configuration
+# IMAP Configuration
 # -----------------------------
-set mbox_type  = Maildir
-set folder     = "~/.local/share/mail/michi.lang@bavarian-caps.de"
+set imap_user  = "michi.lang@bavarian-caps.de"
+set imap_pass  = $smtp_pass
+set folder     = "imaps://bavarian-caps.de:993/"
 set spoolfile  = "+INBOX"
 set postponed  = "+Drafts"
 set record     = "+Sent"

@@ -356,7 +356,9 @@ macro compose \Ce ":set signature='~/.config/neomutt/signatures/michi.extern.bc.
 
 macro compose \Cs ":set signature=''<enter>" "Remove signature"
 
-macro index o "<shell-escape>mbsync -a<Enter>" "Sync all mail with mbsync"
+# Press 'G' in the index to fetch new mail from the IMAP server
+
+bind index G imap-fetch-mail
 
 
 # -----------------------------
@@ -367,7 +369,7 @@ macro index o "<shell-escape>mbsync -a<Enter>" "Sync all mail with mbsync"
 
 # THEME rc
 
-source "~/.config/neomutt/themes/Gruvbox Dark.rc"
+source "~/.config/neomutt/themes/Dracula.rc"
 
 
 # -----------------------------
